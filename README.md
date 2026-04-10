@@ -1,6 +1,6 @@
 # 🚗 Car Rental System (Java)
 
-A **console-based Car Rental System** built using **Java** and **Object-Oriented Programming (OOP)** concepts.
+A **console-based Car Rental System** developed using **Java** and **Object-Oriented Programming (OOP)** concepts.
 This project simulates real-world car rental operations such as renting, returning, and managing cars efficiently.
 
 ---
@@ -11,9 +11,10 @@ This project simulates real-world car rental operations such as renting, returni
 ✨ Return a rented car
 ✨ View available cars in real-time
 ✨ Automatic price calculation
-✨ **10% discount** on rentals longer than 5 days
+✨ 10% discount on rentals longer than 5 days
 ✨ Unique Customer ID generation
 ✨ Clean and interactive console UI
+✨ Can be executed without IDE (using Notepad & Command Prompt)
 
 ---
 
@@ -26,7 +27,6 @@ This project simulates real-world car rental operations such as renting, returni
   * Encapsulation
   * ArrayList (Dynamic Data Handling)
   * Control Structures
-* **Tools:** VS Code / IntelliJ IDEA
 
 ---
 
@@ -42,29 +42,27 @@ Car-Rental-System/
 
 ## ⚙️ How to Run
 
-1️⃣ Clone the repository
+This project can be executed using any Java-supported environment like Notepad, Command Prompt, or IDE.
 
-```
-git clone https://github.com/yourusername/Car-Rental-System.git
-```
+### ▶️ Using Notepad + Command Prompt
 
-2️⃣ Navigate to the project folder
+1. Copy the code into a file named `Main.java`
+2. Open Command Prompt in that folder
+3. Compile the program:
+   javac Main.java
+4. Run the program:
+   java Main
 
-```
-cd Car-Rental-System
-```
+### ▶️ Using IDE (VS Code / IntelliJ)
 
-3️⃣ Compile the program
+1. Open the project folder
+2. Run the `Main.java` file directly
 
-```
-javac Main.java
-```
+---
 
-4️⃣ Run the program
+## 📋 Requirements
 
-```
-java Main
-```
+* Java JDK 8 or above
 
 ---
 
@@ -83,32 +81,29 @@ java Main
 
 ## 💡 Key Functionalities
 
-* 🔹 **Car Management** – Add and track available cars
-* 🔹 **Customer Handling** – Store customer details dynamically
-* 🔹 **Rental System** – Manage active rentals
-* 🔹 **Pricing Logic** – Calculates cost based on days with discount
+* Car Management – Add and track available cars
+* Customer Handling – Store customer details dynamically
+* Rental System – Manage active rentals
+* Pricing Logic – Calculates cost based on days with discount
 
 ---
 
 ## 🚀 Future Enhancements
 
-* 🔸 Add **GUI (Java Swing / JavaFX)**
-* 🔸 Implement **Database (MySQL)** integration
-* 🔸 Add **Login & Authentication System**
-* 🔸 Store data using **File Handling**
-* 🔸 Online booking system (Web version)
+* Add GUI (Java Swing / JavaFX)
+* Implement Database (MySQL) integration
+* Add Login & Authentication System
+* Store data using File Handling
 
 ---
 
 ## 👨‍💻 Author
 
 **Priyanshu Kumar**
-🎓 MCA Student | 💻 Aspiring Java Developer
+MCA Student | Aspiring Java Developer
 
 ---
 
 ## ⭐ Show Your Support
 
-If you like this project, please ⭐ the repository and share it!
-
----
+If you like this project, please ⭐ the repository!
